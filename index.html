@@ -1,218 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <link rel="manifest" href="./manifest.json">
-  <meta name="theme-color" content="#080d20">
-
-  <!-- बाकीचा कोड -->
-</head>
-  <link rel="manifest" href="./manifest.json">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080d1b">
-<title>FF BATTLE ARENA</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d20"><title>FF BATTLE ARENA</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#080d1b;color:white;font-family:Arial,sans-serif;padding-bottom:75px}
-header{background:#151e35;padding:18px;display:flex;justify-content:space-between;align-items:center}
-.logo{color:#8995ff;font-weight:900;font-size:19px}
-main{max-width:650px;margin:auto;padding:15px}
-h2{font-size:20px}
-.card{background:#17233b;border:1px solid #293956;border-radius:14px;padding:16px;margin:12px 0}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.stat{background:#17233b;padding:15px;border-radius:12px}
-.stat b{display:block;font-size:23px;margin-bottom:7px}
-small{color:#b7c2d8}
-button{background:#596cff;color:white;border:0;border-radius:9px;padding:11px;font-weight:bold;margin:4px 2px}
-input,select{width:100%;padding:12px;margin:7px 0;background:#0b1529;color:white;border:1px solid #45516c;border-radius:8px}
-nav{position:fixed;bottom:0;left:0;right:0;background:#151e35;display:flex;justify-content:space-around;padding:9px 2px}
-nav button{background:transparent;font-size:12px}
-.active{color:#a0aaff}
-.hidden{display:none}
-.tag{color:#68e7a4;font-size:12px}
-</style>
-</head>
-<body>
-<header>
- <div class="logo">⚔ FF BATTLE ARENA</div>
- <div>🪙 <span id="coin">21</span></div>
-</header>
-
+:root{--bg:#080d20;--panel:#111a35;--panel2:#182448;--purple:#9b5cff;--cyan:#42e8ff;--muted:#aab5d4;--line:#2a3760}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% -15%,#38205f 0,#101832 38%,var(--bg) 75%);color:#f5f7ff;font:15px system-ui,Arial,sans-serif;min-height:100vh}header{padding:22px 16px 14px;text-align:center}header .logo{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:18px;background:linear-gradient(135deg,#a855f7,#25134e);box-shadow:0 0 28px #9b5cff66;font-weight:1000;font-size:24px}h1{font-size:24px;letter-spacing:1.4px;margin:10px 0 4px}header p{margin:0;color:var(--muted)}main{max-width:850px;margin:auto;padding:8px 14px 90px}.hero,.card{background:linear-gradient(145deg,#182448ee,#10182fee);border:1px solid var(--line);border-radius:18px;padding:18px;margin:12px 0;box-shadow:0 12px 35px #0003}.hero{background:linear-gradient(115deg,#48227b,#17264d 65%,#10263c)}.hero h2{font-size:25px;margin:0 0 7px}.hero p{color:#e0d8f7;margin:0 0 14px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:15px}.stat{background:#080d204f;border:1px solid #ffffff20;border-radius:13px;padding:12px;text-align:center}.stat b{display:block;font-size:19px}.stat small{color:#c5cce4}.section-title{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 8px}.section-title h2{font-size:18px;margin:0}.muted{color:var(--muted)}button,.btn{border:0;border-radius:11px;padding:11px 15px;font-weight:750;background:linear-gradient(100deg,#a855f7,#6946e8);color:white;cursor:pointer}button.secondary{background:#26365e;border:1px solid #40517e}button:disabled{opacity:.5;cursor:not-allowed}.tabs{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;gap:4px;padding:9px 6px calc(9px + env(safe-area-inset-bottom));background:#080d20f2;border-top:1px solid var(--line);backdrop-filter:blur(12px);z-index:3}.tabs button{flex:1;max-width:170px;padding:10px 5px;background:transparent;color:#aeb9d9;font-size:12px}.tabs button.active{background:#392268;color:white}.tournament{display:flex;gap:12px;align-items:center}.game-icon{width:54px;height:54px;flex:none;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#44226d,#172d59);font-size:25px}.grow{flex:1;min-width:0}.grow h3{margin:0 0 4px;font-size:16px}.pill{display:inline-block;border-radius:30px;padding:4px 8px;font-size:11px;background:#23345b;color:#cbd7ff}.price{color:#68f1bd;font-weight:800}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}label{display:block;color:#c6d0ec;font-size:13px;margin:10px 0 5px}input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #35436d;background:#080f25;color:white;font:inherit}input:focus,select:focus{outline:2px solid #9b5cff}.notice{padding:12px;border-radius:12px;background:#2a2145;border:1px solid #5e438a;color:#e7d9ff;font-size:13px}.empty{text-align:center;padding:25px;color:var(--muted)}.hidden{display:none}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.danger{background:#6a2942}.tiny{font-size:12px;color:var(--muted)}footer{text-align:center;color:#8793b5;font-size:12px;padding:20px}
+</style></head><body>
+<header><div class="logo">FF</div><h1>FF BATTLE ARENA</h1><p>Play • Compete • Level Up</p></header>
 <main>
-<section id="home">
- <h2>Welcome, Player! 🔥</h2>
- <div class="card">
-  <h3 id="player">FF Player</h3>
-  <small>Welcome to Battle Arena</small>
- </div>
- <div class="grid">
-  <div class="stat"><b>0</b><small>Desi Points</small></div>
-  <div class="stat"><b>21</b><small>Win Coins</small></div>
-  <div class="stat"><b>9</b><small>Matches Played</small></div>
-  <div class="stat"><b>0</b><small>Matches Won</small></div>
- </div>
- <h2>Tournament History</h2>
- <div class="card">Your tournament history will appear here.</div>
- <h2>Recent Activity</h2>
- <div class="card">Welcome to FF BATTLE ARENA!</div>
+<section id="homePage">
+<div class="hero"><span class="pill">WELCOME TO THE ARENA</span><h2>Ready for the next battle?</h2><p>Find a tournament, register your player name and track your demo points.</p><button onclick="showPage('tournaments')">Explore tournaments</button>
+<div class="stats"><div class="stat"><b id="homeCount">0</b><small>Tournaments</small></div><div class="stat"><b id="homePoints">100</b><small>Demo points</small></div><div class="stat"><b>24/7</b><small>Arena access</small></div></div></div>
+<div class="section-title"><h2>Featured tournaments</h2><button class="secondary" onclick="showPage('tournaments')">View all</button></div><div id="featured"></div>
+<div class="notice">Demo version: registrations and points are stored only in this browser. No real-money entry fees, deposits, withdrawals or cash prizes are enabled.</div>
 </section>
-
-<section id="tournaments" class="hidden">
- <h2>🏆 Tournaments</h2>
- <div id="list"></div>
-</section>
-
-<section id="wallet" class="hidden">
- <h2>🪙 Wallet</h2>
- <div class="card"><small>Desi Points (Demo)</small><h1>0</h1></div>
- <div class="card"><small>Win Coins (Demo)</small><h1>21</h1></div>
- <div class="card">Demo wallet only. Real-money transactions are disabled.</div>
-</section>
-
-<section id="profile" class="hidden">
- <h2>👤 Profile</h2>
- <div class="card">
-  <input id="pname" placeholder="Enter player name">
-  <button onclick="saveProfile()">Save Profile</button>
- </div>
- <div class="card">
-  <h3>Other Sections</h3>
-  <p>🏆 Leaderboard</p>
-  <p>🎮 My Matches</p>
-  <p>👥 Squad Team</p>
-  <p>🔔 Notifications</p>
-  <p>⚙ Settings</p>
-  <p>🎧 Support</p>
- </div>
- <div class="card">
-  <h3>Admin Panel</h3>
-  <input id="pin" type="password" placeholder="Demo Admin PIN">
-  <button onclick="login()">Login</button>
-  <div id="admin" class="hidden">
-   <h3>Add Tournament</h3>
-   <input id="tname" placeholder="Tournament name">
-   <select id="type">
-    <option>SOLO</option>
-    <option>DUO</option>
-    <option>SQUAD</option>
-   </select>
-   <input id="slots" type="number" placeholder="Total players">
-   <button onclick="addTournament()">Add Tournament</button>
-   <h3>Manage Tournaments</h3>
-   <div id="manage"></div>
-   <small>Demo PIN: 1234. Not secure for public use.</small>
-  </div>
- </div>
-</section>
+<section id="tournamentsPage" class="hidden"><div class="section-title"><h2>Available tournaments</h2><span class="pill">DEMO</span></div><div id="allTournaments"></div></section>
+<section id="walletPage" class="hidden"><div class="section-title"><h2>My demo wallet</h2></div><div class="card"><div class="muted">Demo points balance</div><div style="font-size:36px;font-weight:900;margin:8px 0" id="walletPoints">100 pts</div><p class="tiny">Points are for testing the interface only. They have no cash value and cannot be purchased or withdrawn.</p></div><div class="notice">This wallet is a visual demo only. Do not enter bank, UPI, card or payment details.</div></section>
+<section id="profilePage" class="hidden"><div class="section-title"><h2>Player profile</h2></div><div class="card"><label for="playerName">Player name</label><input id="playerName" maxlength="24" placeholder="Enter player name"><label for="playerUid">Game UID (optional)</label><input id="playerUid" maxlength="24" placeholder="Enter game UID"><button style="margin-top:14px" onclick="saveProfile()">Save profile</button><p id="profileMsg" class="tiny"></p></div><div class="card"><h3>My registrations</h3><div id="myRegs" class="muted">No registrations yet.</div></div></section>
+<section id="adminPage" class="hidden"><div class="section-title"><h2>Admin demo panel</h2><span class="pill">LOCAL ONLY</span></div><div class="card" id="adminLogin"><p class="muted">Enter demo PIN to manage tournament listings on this browser.</p><label>Demo PIN</label><input id="adminPin" type="password" inputmode="numeric" placeholder="PIN"><button style="margin-top:12px" onclick="adminUnlock()">Unlock</button><p class="tiny">Demo PIN: 1234. This is not secure authentication.</p></div><div id="adminTools" class="hidden"><div class="card"><h3>Add tournament</h3><label>Tournament name</label><input id="newTitle" placeholder="e.g. Solo Clash"><div class="grid2"><div><label>Mode</label><select id="newMode"><option>Solo</option><option>Duo</option><option>Squad</option></select></div><div><label>Slots</label><input id="newSlots" type="number" min="2" max="100" value="48"></div></div><label>Start date / time</label><input id="newDate" type="datetime-local"><button style="margin-top:14px" onclick="addTournament()">Add tournament</button></div><div class="card"><h3>Manage listings</h3><div id="adminList"></div></div><button class="secondary" onclick="adminLock()">Lock admin panel</button></div></section>
+<footer>FF BATTLE ARENA • Demo website</footer>
 </main>
-
-<nav>
- <button class="active" onclick="page('home',this)">⌂<br>Home</button>
- <button onclick="page('tournaments',this)">🏆<br>Tournaments</button>
- <button onclick="page('wallet',this)">🪙<br>Wallet</button>
- <button onclick="page('profile',this)">👤<br>Profile</button>
-</nav>
-
+<nav class="tabs"><button class="active" data-page="home" onclick="showPage('home')">⌂<br>Home</button><button data-page="tournaments" onclick="showPage('tournaments')">⚔<br>Tournaments</button><button data-page="wallet" onclick="showPage('wallet')">◈<br>Wallet</button><button data-page="profile" onclick="showPage('profile')">☺<br>Profile</button><button data-page="admin" onclick="showPage('admin')">⚙<br>Admin</button></nav>
 <script>
-let tournaments=JSON.parse(localStorage.getItem("ffdata")||"null")||[
- {name:"SOLO FULL MAP",type:"SOLO",slots:48},
- {name:"DUO BATTLE",type:"DUO",slots:48},
- {name:"SQUAD BATTLE",type:"SQUAD",slots:48}
-];
-
-function page(id,btn){
- document.querySelectorAll("main section").forEach(s=>s.classList.add("hidden"));
- document.getElementById(id).classList.remove("hidden");
- document.querySelectorAll("nav button").forEach(b=>b.classList.remove("active"));
- btn.classList.add("active");
-}
-
-function safe(s){
- return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-}
-
-function save(){
- localStorage.setItem("ffdata",JSON.stringify(tournaments));
- render();
-}
-
-function render(){
- document.getElementById("list").innerHTML=tournaments.map((t,i)=>`
- <div class="card">
- <span class="tag">● REGISTRATION OPEN</span>
- <h3>${safe(t.name)}</h3>
- <small>${safe(t.type)} • ${t.slots} Players</small>
- <p>🏆 Tournament</p>
- <button onclick="alert('Demo tournament. Live registration is not enabled.')">View Tournament</button>
- </div>`).join("");
-
- document.getElementById("manage").innerHTML=tournaments.map((t,i)=>`
- <div class="card">
- ${safe(t.name)}
- <button onclick="editTournament(${i})">Edit</button>
- <button onclick="deleteTournament(${i})">Delete</button>
- </div>`).join("");
-}
-
-function login(){
- if(document.getElementById("pin").value==="1234"){
-  document.getElementById("admin").classList.remove("hidden");
- }else alert("Incorrect PIN");
-}
-
-function addTournament(){
- let name=document.getElementById("tname").value.trim();
- let slots=Number(document.getElementById("slots").value);
- if(!name||!slots||slots<1){
-  alert("Enter tournament name and player count");
-  return;
- }
- tournaments.push({
-  name:name,
-  type:document.getElementById("type").value,
-  slots:slots
- });
- save();
- document.getElementById("tname").value="";
- document.getElementById("slots").value="";
- alert("Tournament added!");
-}
-
-function editTournament(i){
- let name=prompt("Enter new tournament name",tournaments[i].name);
- if(name&&name.trim()){
-  tournaments[i].name=name.trim();
-  save();
- }
-}
-
-function deleteTournament(i){
- if(confirm("Delete this tournament?")){
-  tournaments.splice(i,1);
-  save();
- }
-}
-
-function saveProfile(){
- let name=document.getElementById("pname").value.trim();
- if(name){
-  document.getElementById("player").textContent=name;
-  localStorage.setItem("ffplayer",name);
-  alert("Profile saved!");
- }
-}
-
-let saved=localStorage.getItem("ffplayer");
-if(saved)document.getElementById("player").textContent=saved;
-
+const defaults=[{id:1,title:'Solo Clash',mode:'Solo',slots:48,date:'Open practice lobby',status:'Open'},{id:2,title:'Duo Battle',mode:'Duo',slots:24,date:'Open practice lobby',status:'Open'},{id:3,title:'Squad Championship',mode:'Squad',slots:12,date:'Open practice lobby',status:'Open'}];
+const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};let tournaments=read('ffa_tournaments',defaults),regs=read('ffa_regs',[]),points=read('ffa_points',100);let admin=false;
+function save(){localStorage.setItem('ffa_tournaments',JSON.stringify(tournaments));localStorage.setItem('ffa_regs',JSON.stringify(regs));localStorage.setItem('ffa_points',String(points));}
+function showPage(p){document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));document.getElementById(p+'Page').classList.remove('hidden');document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.page===p));render();}
+function card(t){return `<div class="card tournament"><div class="game-icon">⚔</div><div class="grow"><h3>${esc(t.title)}</h3><div class="tiny">${esc(t.mode)} • ${esc(String(t.slots))} slots</div><div class="tiny">${esc(t.date||'Date to be announced')}</div><span class="pill">${esc(t.status||'Open')}</span></div><button onclick="registerFor(${t.id})">Join</button></div>`}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function render(){let html=tournaments.length?tournaments.map(card).join(''):'<div class="empty">No tournaments yet.</div>';document.getElementById('featured').innerHTML=tournaments.slice(0,2).map(card).join('')||'<div class="empty">No tournaments yet.</div>';document.getElementById('allTournaments').innerHTML=html;document.getElementById('homeCount').textContent=tournaments.length;document.getElementById('homePoints').textContent=points;document.getElementById('walletPoints').textContent=points+' pts';document.getElementById('playerName').value=localStorage.getItem('ffa_name')||'';document.getElementById('playerUid').value=localStorage.getItem('ffa_uid')||'';let mine=regs.filter(r=>r.name===(localStorage.getItem('ffa_name')||''));document.getElementById('myRegs').innerHTML=mine.length?mine.map(r=>`<p>• ${esc(r.title)} <span class="pill">Registered</span></p>`).join(''):'No registrations yet.';if(admin)renderAdmin();}
+function registerFor(id){let t=tournaments.find(x=>x.id===id);if(!t)return;let name=localStorage.getItem('ffa_name');if(!name){alert('Please save your player name in Profile first.');showPage('profile');return;}if(regs.some(r=>r.id===id&&r.name===name)){alert('You are already registered for this demo tournament.');return;}regs.push({id,title:t.title,name});save();render();alert('Demo registration saved! No payment required.');}
+function saveProfile(){let n=document.getElementById('playerName').value.trim();if(!n){alert('Enter your player name.');return;}localStorage.setItem('ffa_name',n);localStorage.setItem('ffa_uid',document.getElementById('playerUid').value.trim());document.getElementById('profileMsg').textContent='Profile saved on this device.';render();}
+function adminUnlock(){if(document.getElementById('adminPin').value==='1234'){admin=true;document.getElementById('adminLogin').classList.add('hidden');document.getElementById('adminTools').classList.remove('hidden');renderAdmin();}else alert('Incorrect demo PIN.');}
+function adminLock(){admin=false;document.getElementById('adminLogin').classList.remove('hidden');document.getElementById('adminTools').classList.add('hidden');document.getElementById('adminPin').value='';}
+function addTournament(){let title=document.getElementById('newTitle').value.trim();if(!title){alert('Enter tournament name.');return;}let date=document.getElementById('newDate').value; tournaments.push({id:Date.now(),title,mode:document.getElementById('newMode').value,slots:Math.max(2,Number(document.getElementById('newSlots').value)||2),date:date?new Date(date).toLocaleString():'Date to be announced',status:'Open'});save();document.getElementById('newTitle').value='';render();alert('Tournament added to this browser.');}
+function deleteTournament(id){if(!confirm('Delete this tournament from this browser?'))return;tournaments=tournaments.filter(t=>t.id!==id);regs=regs.filter(r=>r.id!==id);save();render();}
+function renderAdmin(){document.getElementById('adminList').innerHTML=tournaments.map(t=>`<div class="row" style="padding:10px 0;border-bottom:1px solid var(--line)"><span>${esc(t.title)}</span><button class="danger" onclick="deleteTournament(${t.id})">Delete</button></div>`).join('')||'<p class="muted">No listings.</p>';}
 render();
-</script>
-</body>
-<script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./service-worker.js");
-  });
-}
-</script>
-</html>
+</script></body></html>
+
+
